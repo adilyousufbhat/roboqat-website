@@ -719,3 +719,5 @@ a.cbox:hover{transform:translateY(-3px);box-shadow:0 18px 36px -22px rgba(23,23,
   .head-cta{display:none}
   [dir=rtl] .nav a{padding:10px 5px;font-size:14.5px}
 }
+/* text links inside copy */
+.in-link{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
